@@ -20,7 +20,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "Dw6mw1Q8Kdf1E+uIbrdPiA", "kid": "tuYMoNKOj5c5Xwe04uU6EA"}], "type": "temporary"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41UuwOYpcAjBwGogpoktYjJ--V_3gQYNKbpgh5Ae0aUuE=tIQk/dash-wv/jitp-dashisowm/2606/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41UuwOYpcAjBwGogpoktYjJytj_Dzw-f1DJbE9KR31hp0=EGqL/dash-wv/jitp-dashisowm/2606/default_ott.mpd
 
 
 
@@ -41,25 +41,25 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 
 ##803
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="803.astro" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
-https://abeott.short.gy/main
+##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41ltmZFY9rFyrd4zMxvzdeZeWU6wuHrmVFT5fGudlKDXA=Tvm9/dash-wv/jitp-dashisowm/5099/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41ltmZFY9rFyrd4zMxvzdeZS0EMXWxgmGPLDo915li624=FnUm/dash-wv/jitp-dashisowm/5099/default_ott.mpd
 
 
 
 ##804
 #EXTINF:-1 tvg-id="804.astro" ch-number="804" tvg-logo="https://i.ibb.co/4Wk65pX/Astro-Arena-Bola-2-2024.png" group-title="SPORTS",804 Arena Bola 2 HD (Not 24H)
-https://abeott.short.gy/main
+##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-##https://linears2-playback.astro.com.my/vsg/410oSvBtvmhngiEjUrfUgT4G70Q_bJDXRWO4trQ2htCLo=CZT3/dash-wv/jitp-linearwm/5100/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/410oSvBtvmhngiEjUrfUgT4H29GqRtX3qDoM_zsgQqPqY=1ZZM/dash-wv/jitp-linearwm/5100/default_ott.mpd
 
 
 @#EXTINF:-1 tvg-id="804.astro" ch-number="804" tvg-logo="https://i.ibb.co/4Wk65pX/Astro-Arena-Bola-2-2024.png" group-title="SPORTS",804 Arena Bola 2 HD (Not 24H)
@@ -75,11 +75,11 @@ http://31.42.176.223/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07
 
 ##810
 #EXTINF:-1 tvg-id="810.astro" tvg-name="Astro SuperSport 3 HD" ch-number="810" tvg-logo="https://i.ibb.co/TxKff1Kj/Astro-Grandstand-2024.png" group-title="SPORTS",810 Grandstand HD (Not 24H)
-https://abeott.short.gy/main
+##https://abeott.short.gy/main
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5be66a6f88efee3d6e30f72a9c58e310:168f3fadfc730ba3dfc932f7c430e27d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.5733245834 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41p5A1pZ7IIoLnkqA1LyE8S7xsoorgot7bUYbPkk159Hk=mVLj/dash-wv/jitp-dashisowm/2701/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41p5A1pZ7IIoLnkqA1LyE8S0W-_Mx6ma9ZbWx9oqlOq2o=sUgZ/dash-wv/jitp-dashisowm/2701/default_ott.mpd
 
 
 ##811

@@ -239,6 +239,8 @@ https://www.dropbox.com/scl/fi/2a0xgpbxdmbyker27wlk0/X-Men-2000.mp4?rlkey=iuwssx
 #EXTINF:-1 group-title="MARVEL" tvg-logo="https://www.dropbox.com/scl/fi/t5nc8igmi0oc2fl3kt1ty/p_drstrangeinthemultiverseofmadness_245_476cabb1.jpeg?rlkey=2sdyyixixfe3t5g3kb5fz4d8j&st=5ntfu55m&dl=1", Doctor Strange In The Multiverse of Madness
 https://www.dropbox.com/scl/fi/vpdn73paliis05ehb2enk/4_5965244038343824518.mp4?rlkey=7s89ppqc1ijitrct59nwwiouf&st=l1wd3aoc&dl=1
 
+#EXTINF:-1 group-title="MARVEL" tvg-logo="https://www.dropbox.com/scl/fi/4tc8696t7n1d9lhp4tw54/Avengers_Endgame_Encore_poster.jpg?rlkey=ta1ejchtarppg773gia8a4b80&st=qcq8bllp&dl=1", Avengers Endgame: Encore
+https://www.dropbox.com/scl/fi/rmo6gv3ieaxz3rx93xqwa/4_6032786844364579431.mp4?rlkey=gofleatrdq4yd1ktatxlq8nur&st=k7stox3r&dl=1
 
 
 ###################### PRAMLEE
@@ -5095,7 +5097,125 @@ https://www.dropbox.com/scl/fi/siovzi6v3ndtpq6johwgg/The.Dog.Stars.2026.mp4?rlke
 #EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/ti6f3xvh8yjj0syxixfln/MV5BN2U1OTkxMjEtZmNhYi00ZGExLWIyMjktODIxNmRjN2M3YjRlXkEyXkFqcGc-._V1_.jpg?rlkey=785mikwixvgyzwqhywat4m09k&st=0bpuxllu&dl=1", Baththa
 https://www.dropbox.com/scl/fi/gds3mn2x1b8h166nn9ew2/4_5994582775259208649.mp4?rlkey=dtmbytn3eodt2xoazytcn5eld&st=cgudqlyy&dl=1
 
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/yeaskizar5f81sxw43ath/resident-evil.jpg?rlkey=9yae56rj4eauossbphyzeuthn&st=cevxspei&dl=1", Resident Evil 2026
+https://www.dropbox.com/scl/fi/rrgojy0yl69qwt4wdjl4b/Resident.Evil.2026.mp4?rlkey=u68ewi4pad8709z59l48lqpii&st=qr4nrb04&dl=1
 
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/bkzguia6ciw5ygym0pzd6/siccin-9.webp?rlkey=g9lrarfv3r1uireghfsojm53f&st=24gm4e66&dl=1", Siccin 9
+https://www.dropbox.com/scl/fi/i60j7j99vq2srqseaxv8e/Siccin.9.2026.mp4?rlkey=nx1epss1hge6r5m20ephkwjao&st=dhofyfvi&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/5qpd8s889fz6euuxlmvgh/thai-fighter.jpg?rlkey=xc43y7z24r4juz07y72jikqqk&st=zqurt3bd&dl=1", Thai Fighter
+https://www.dropbox.com/scl/fi/zmkeg82tq19e3l1wzghw9/Thai.Fighters.2026.mp4?rlkey=s8z77e0miwasbz2n8zc1lkb06&st=no313dnn&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/9pcgmwvng0krhmihnjs24/magudam.jpeg?rlkey=gxaovokwdut5iduxgsei706qd&st=qtb90lmn&dl=1", Magudam
+https://www.dropbox.com/scl/fi/vrsyzesifsjdlc2l80orf/Magudam.2026.mp4?rlkey=2o0zw80meryzdv3yqsinuc6s3&st=xkh8xumo&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/bljnt4x04iwpqyxmtirwb/Apocalypse.Z.New.World.jpg?rlkey=lnhej52plmpeu8hu0n5w6n692&st=4eocatc4&dl=1", Apocalypse Z New World
+https://www.dropbox.com/scl/fi/d0n88fef34u2t6kk2tawv/Apocalypse.Z.New.World.mp4?rlkey=68e0po8c6mjkr5icniyzuo0cy&st=nl5an0xo&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/gmd12tj41p8anuscykup3/Beware.Boiuna.jpg?rlkey=qd8zhyfui2t62a6wmh8q4qhdd&st=frrf3he3&dl=1", Beware Boiuna
+https://www.dropbox.com/scl/fi/qt02d1a7f6jf5x34lzifk/Beware.Boiuna.2026.mp4?rlkey=00dr7vezyeqrfp9aw2x1h9kpf&st=fjx2up2u&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/pi3surzxs21acktksi5pz/Dosa.Penebusan.atau.Pengampunan.jpeg?rlkey=wjzjc76wuqqt94f6lb5iwz3o2&st=s5zfbgwm&dl=1", Dosa Penebusan atau Pengampunan
+https://www.dropbox.com/scl/fi/3mqtfxj71u9evw5rfa707/Dosa.Penebusan.atau.Pengampunan.mp4?rlkey=tp8zy9to8uwdpiznqxx1a9y1r&st=ey4swstd&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/nlj7vie7uzzxibj2pom3l/ain.jpg?rlkey=fzqjhqyrv0u80g36wz20vy60g&st=fo2r9eae&dl=1", Ain
+https://www.dropbox.com/scl/fi/xjs4k6da01ya94f0hvtfe/Ain.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=wd6pzxddn4xvhutrdkgc0fuop&st=xwlupc9h&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/ue37rdgjj5nvur5yy23um/The.Mongoose.jpg?rlkey=g3bk7x9o206ok5hx7pbeol08f&st=ptn3lvob&dl=1", The Mongoose
+https://www.dropbox.com/scl/fi/1u32ebu002jafoj6dg4v1/The.Mongoose.mp4?rlkey=wn2vfuisfy3vrd15jfeqfdfgh&st=a265ezcj&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/y64q2mtj6qtq444m5dnkf/Petaka.Gunung.Welirang.jpeg?rlkey=nqcf7pu6txk7un0mvnechk3l6&st=5y3dnm7u&dl=1", Petaka Gunung Welirang
+https://www.dropbox.com/scl/fi/1fet5a6m2jy175nimlqpk/Petaka.Gunung.Welirang.mp4?rlkey=5gzygi28jjb52lu322f5f0r6e&st=v1x3owdf&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/79r10hyuctji16txbr5jr/Chelot-Social-Media-1080-X-1350-px-H-M-1.jpg?rlkey=2fpsg9sodmgd73roq92nbuysn&st=75u9tibx&dl=1", Chelot
+https://www.dropbox.com/scl/fi/pm9gu280iivmx726tqpyx/5_6300777977407873582.mp4?rlkey=lzbb0xue269otc02xzyj88pi7&st=fo20hlqg&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/1d69890r2bgy3mtinoofv/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc-._V1_FMjpg_UX1000_.jpg?rlkey=mo477hd5qfu4cv1ql0a1oyqnv&st=t4e49neg&dl=1", The Odyssey 2026
+https://www.dropbox.com/scl/fi/k7kykejp8n4ivlsbjzve6/4_6016991131470931426.mp4?rlkey=b8nbtozc7uwltf0tdpx0fd1ee&st=2inlgw2c&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/tel3hiwl3zsahckuetkhf/MV5BMzYwNmI5YmQtNGJkNi00NjFjLWI4N2MtNGZlZmQwN2E0NTU4XkEyXkFqcGc-._V1_.jpg?rlkey=avmsphz3o98nhqd1xd6mmd9p0&st=mzkew737&dl=1", The Keris
+https://www.dropbox.com/scl/fi/4958fc12cm0niht9as37f/4_6019572101873148242.mp4?rlkey=i3c56vkvl7jmp290adephqej8&st=65lvkoqb&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/kvyp28507g0jaye8667tf/Neerja_Poster.jpg?rlkey=dvm8z9hcfm16s2xcnhi1w44fw&st=uw6fsqro&dl=1", Neerja
+https://www.dropbox.com/scl/fi/gze44dep676k3ak9lz4va/4_5924717010406607717.mp4?rlkey=8huro9gacxu6c4k7cv4sc5q3r&st=yhg2544r&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/1ncprq7u8b8pw8n26iwwd/the-foreigner.jpg?rlkey=6adlz916xgho5n5i6zaf1ziav&st=6hlj2kky&dl=1", The-Foreigner
+https://www.dropbox.com/scl/fi/5n7lga4vlu9szsyik8dfx/The-Foreigner-2017-Subs-Malay.mp4?rlkey=1r07zndh2xsxknzxhtq4k875g&st=9aheo6h5&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/fqxxkhb8rjus33qh310fn/402-Rumah-Sakit-Angker-Korea.jpg?rlkey=run20ih6ky3pp9up2ovd0qw54&st=mxns5u9n&dl=1", 402 Rumah Sakit Angker Korea
+https://www.dropbox.com/scl/fi/8v7hz7e1q4zf27ln9jeze/402.Rumah.Sakit.Angker.Korea..mp4?rlkey=guau21xyv5qdxfjdq5ornw0dh&st=tlwy44wk&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/fczl39fd52us8qyaq4myh/the-samurai-and-the-prisoner.jpg?rlkey=j0536kpv14tuayk76z3ten3o7&st=iwghwsov&dl=1", The Samurai and The Prisoner
+https://www.dropbox.com/scl/fi/fzooungpwu2565p1bdvul/The.Samurai.and.the.Prisoner.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=9xc6gwugdkkrofimhcq4pkiu0&st=s0o08dun&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/3g7c86mzkn73a4y92g6m9/adidas-vs-puma-the-brothers-feud.jpg?rlkey=f8emzdaeyzurgt6puughs7wfb&st=aiovk4eh&dl=1", Adidas vs Puma :The Brothers Feud
+https://www.dropbox.com/scl/fi/cpw1hk8gj9a6h8lrh67ex/Adidas.Vs.Puma.The.Brothers.Feud..mp4?rlkey=hsk50rykctmkl7klqrd6ot4rq&st=ttuxdpom&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/fgbym1xuy0fb4bt0vrw39/MV5BMzZhNGQ3ZmYtODllNS00Njc2LTg2MmItYWI2ZWUwMWQwNGNiXkEyXkFqcGc-._V1_.jpg?rlkey=nr66raaqvl91nylhwnt2ggcap&st=v7884rnh&dl=1", Jailer 2
+https://www.dropbox.com/scl/fi/ljay8z872tisu1fvtf7hr/4_6028096379300093959.mp4?rlkey=3ud73hump6ae9sqlyvxp3k0wk&st=it0vabd9&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/avfn2c49xsvoin8psdn96/fb_img_1794742302399.jpg?rlkey=qihrzvjkdvno5bgimk2qbivdm&st=orv6ipes&dl=1", Daayra
+https://www.dropbox.com/scl/fi/v9lwethp2goxep2y1hlz3/4_6037470029459496933.mp4?rlkey=ksga8ik49fkvy3k1htlb9jwd2&st=a5r4hnj8&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/77m8s863mg26gri4ygltx/images.jpeg?rlkey=mw6flvogfktz68afgh53rba0l&st=fzevi8lg&dl=1", Tikus
+https://www.dropbox.com/scl/fi/53cpzejv429ut6t3lxkqi/4_6039495420072172978.mp4?rlkey=pf2w3hpbl7rtqamsga33o0roh&st=4l3mrxsj&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/615rn43y2q05lowt1lj5e/MV5BMzU0NDY0NDEzNV5BMl5BanBnXkFtZTgwOTIxNDU1MDE-._V1_.jpg?rlkey=retk9utf361m0xrcxkfnytyeg&st=41pzt6sx&dl=1", The Hobbit
+https://www.dropbox.com/scl/fi/i478kxxzhvul6vr9cnw7c/4_5863717591356281204.mp4?rlkey=4npy19f78uuanooxibllgns3w&st=ohf1gnag&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/dgez3ygw2x49s0a8384uc/Ranabaali.2026.jpg?rlkey=59ft5bmvz796cseaup1i5inqq&st=rew8sjcy&dl=1", Ranabaali
+https://www.dropbox.com/scl/fi/59je7jq0f2t6p8hurwo8n/Ranabaali.2026.720p.MalaySub.HHH.mp4?rlkey=buteur1e2efi2ujnypawod24k&st=qds0uyyr&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/5oidf01f2dogcw972k5kt/Blind.Game.2026.jpg?rlkey=jeadnqnjylduxxvqvztxssyig&st=pg23aq7e&dl=1", Blind Game
+https://www.dropbox.com/scl/fi/gb22hn6p1u5ja5dr98x1k/Blind.Game.2026.720p.MalaySub.HHH.mp4?rlkey=x2czwugntxftn9ab4ttjcg9q0&st=gnb8qtl4&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/gbgdjd17ldosgcohns3su/The.Beast.2026.jpg?rlkey=fj506yvudnmph2gmcihxtzb6b&st=jbt1i0d7&dl=1", The Beast
+https://www.dropbox.com/scl/fi/jhlietkdtymrniixlkhnn/The.Beast.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=8l903m35ol270d5nfmzw881h4&st=b4d3eiik&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/mftgf01uw5okiw7oh5rl7/Street-Fighter-movie-2014.jpg?rlkey=60jflibdf58j1svbav86s1bp9&st=z83izpej&dl=1", Street Fighter: Assassin's Fist 2014
+https://www.dropbox.com/scl/fi/p6snjmu8zb8w3fmnjqr0e/Street-Fighter_-Assassin-s-Fist-2014-_Malay-Sub.mp4?rlkey=vsg2trhlasmp7p39mobg7fzc0&st=uqttyta6&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/01x0b33g058vb15jxf1e7/the-witch-part-2.jpg?rlkey=sk434smsfe0e28kihtyu0rpiy&st=42u8pklj&dl=1", The Witch Part 2: The Other One
+https://www.dropbox.com/scl/fi/s3n32xzij140bfve3x7nf/The-Witch-Part-2-The-Other-One-2022-720p-BluRay-MalaySub.mp4?rlkey=0eg3i6ws85ppcgrecsw2j2s7x&st=zxgaw53e&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/5v734srrfuu5xfntfmhks/tumbal-darah.jpg?rlkey=3kiu5dlawyec7udzh3lro64dh&st=m1ylkl3p&dl=1", Tumbal Darah
+https://www.dropbox.com/scl/fi/gc08xcbtg5h14gbp605lz/Tumbal.Darah.2024.720p.MalaySub.WEB.MSM.mp4?rlkey=cw1wswu1fq7vnim9av76praem&st=tgumgqv1&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/292o6yum69kwrcur7oq2a/the-paradise.jpeg?rlkey=8qi0n9dyyysox976umegifz77&st=14k9g6zc&dl=1", The Paradise
+https://www.dropbox.com/scl/fi/7ti7a5zwvlat2or3uzep3/The.Paradise.2026.720p.MalaySub.HHH.mp4?rlkey=dyhblbfx8ug3fgi8n77g377yc&st=nqasastz&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/ttfi6p5tiwj5tis1xld2q/raja-shivaji.jpeg?rlkey=tpw8s3m2z2jr460qhcoa78eyc&st=ih9t6d38&dl=1", Raja Shivaji
+https://www.dropbox.com/scl/fi/l175gndf9ll5r7csp5p69/Raja.Shivaji.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=nekqlw1d61raj0jjsf8p2d6hs&st=mqsdd4g5&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/edtc723n5skz6lir5o1dt/418.jpeg?rlkey=ikji0x7wl4sa64blnygh6z3el&st=6o1ogjk6&dl=1", 418
+https://www.dropbox.com/scl/fi/1vhwbl2feqb93hvo61rof/418.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=cd01d5veozmsswlm6knuhd5er&st=rpdcawhr&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/uavlqs9qm6rpfcw4pw0ec/breeder.jpg?rlkey=5m9yhtj5j53t00oc9vkqnwll8&st=wu0nn02q&dl=1", Bredeer
+https://www.dropbox.com/scl/fi/k50fewphl82rvx16dip6x/Breeder.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=96yq8irfs3hdzcilfx2vavfhe&st=stztlum1&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/7zfcsivig985dwc3upt6u/9e68d227-c47d-4c29-8d5a-9a3e1b9af196.jpg?rlkey=3ezbruhfd9wmmh37gw1sen07v&st=ympxaqva&dl=1", Street Fighter 2026
+https://www.dropbox.com/scl/fi/5t9os4neprl4opsjxx4xk/4_5787412489410979182.mp4?rlkey=k45u7aq89vtrmnx9v1g27rayk&st=miii9qg3&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/9lqbpzgvqigluk2e69g1j/euZui1pdwjYyHcrW3PCVnzuJFSC.jpg?rlkey=tcxgdardi27ujlfi8vh8ovw3x&st=9nznjxiy&dl=1", The Internship
+https://www.dropbox.com/scl/fi/xoazi3orkm08p7588a5lz/4_5787275273795806618.mp4?rlkey=44ieooj93zoup2vi3a3k2pgas&st=46il4zsz&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/xy4c28tpbenwm4ezzgwie/Drishyam_2015_film.jpg?rlkey=814gkx202w6av0z1xey5n1o38&st=xf9tb8t2&dl=1", Drishyam 2015
+https://www.dropbox.com/scl/fi/2k60z2z0n4e4y0ms23jx8/4_5782931111944398206.mp4?rlkey=cseewbdv3te32d8rfuvm52y4p&st=ip8h62lu&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/qusbn186udfmq882fcgvj/MV5BMDIwNjYyZDctMGZhZS00YzUzLWFiZWItNjc3YTg5MDY5M2M1XkEyXkFqcGc-._V1_.jpg?rlkey=dok7eefdhqkpcydcr7ffgiklh&st=9oh6ummz&dl=1", Drishyam 2
+https://www.dropbox.com/scl/fi/ez7lc3t18yny2juyom2qy/4_5785338423933936201.mp4?rlkey=23l8xuz7zxwig4wq87l5oajbf&st=skutsegh&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/k6u2h01x26leu3o7v2yuz/MV5BMzJlNzY1MTQtM2VmMy00OWQ4LTk0ZDQtODZiODUwMWZkZWYyXkEyXkFqcGc-._V1_FMjpg_UX1000_.jpg?rlkey=n68j3b833adcko2y3fics94f6&st=itp0bsqd&dl=1", Drishyam: The Conclusion
+https://www.dropbox.com/scl/fi/xwlph7fl62xci2w5q9me7/4_5785338423933936203.mp4?rlkey=puf3tlsdd622wwnlcj4qg4jvw&st=opojw8hk&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/l40yd8yl7ecfbqnztrcy1/images-1.jpeg?rlkey=66yom2wryl57e2f9tqgfzvwoq&st=7udbfz6q&dl=1", Peluru Senja
+https://www.dropbox.com/scl/fi/q8qcvs2fn91gy74vg8bz7/4_5789664289224662744.mp4?rlkey=ic32lyd5ad2yhwxqe4lnkr8ob&st=ss8wwzzq&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/fv8oizauqjcj4vkdek5w5/images-2.jpeg?rlkey=pely7yvci5fx9c61lkqceelf7&st=p7z7a1gd&dl=1", Serangan Balik
+https://www.dropbox.com/scl/fi/00plmt5gc6nqko0iwj8km/4_6032670296132035464.mp4?rlkey=ct75ohm8wkivcqn8zqgjy08ej&st=m4g0jb8w&dl=1
+
+#EXTINF:-1 group-title="Jstore-Top Netflix" tvg-logo="https://www.dropbox.com/scl/fi/d34cww132dfq6hbh6u7l6/Eleven_film_poster.jpg?rlkey=gz7lpiva48mz8u9gqyejjtjfr&st=pzk45dl5&dl=1", Eleven
+https://www.dropbox.com/scl/fi/kqwxmgf3nmw92ng1djjam/4_5798594780363500448.mp4?rlkey=icz7ydy8deh6xh0r5ckikivrn&st=ineb3ltw&dl=1
 
 
 ######################### Lupin Season 3
@@ -5432,7 +5552,14 @@ https://www.dropbox.com/scl/fi/d0fwgem3l93wkkynchj7y/Gerak-Khas-2-0-2026-EP19.mp
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E20
 https://www.dropbox.com/scl/fi/v2bit6p07wohd0wu7ji1d/Gerak-Khas-2-0-2026-EP20.mp4?rlkey=x7t27igzx7pp47l539jroo6fo&st=7bamugyc&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E21
+https://www.dropbox.com/scl/fi/bm1tohn0vl1a22s54iouy/Gerak-Khas-2-0-2026-EP21.mp4?rlkey=cp4pqdv02mb2cs5le9hjo2sm6&st=7wkyyi98&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E22
+https://www.dropbox.com/scl/fi/hcwue6o1qmigl5kkh549g/Gerak-Khas-2-0-2026-EP22.mp4?rlkey=coa8ge5ramde0amfo22jh0eq2&st=dms95aaf&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E23
+https://www.dropbox.com/scl/fi/6o33on8ptxiqfc59e2lcw/Gerak-Khas-2-0-2026-EP23.mp4?rlkey=agqfmtvplod4nkjr6v5x75i0v&st=cf8yu31o&dl=1
 
 ##################### Kilauan Emas Selebriti
 
@@ -5630,9 +5757,25 @@ https://www.dropbox.com/scl/fi/43ohkffkzwpz8joil19mu/FNP22-Suamiku-Anak-Mak-2026
 https://www.dropbox.com/scl/fi/pu47j9e1qtkdp3h96d72s/Suamiku-Anak-Mak-2026-EP17-MalaySub.mp4?rlkey=cfithy29wm8hqr9tj26f44t14&st=srqsscy7&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E18
+https://www.dropbox.com/scl/fi/zofqxairmgdqo5l406lyi/FNP22-Suamiku-Anak-Mak-2026-EP18-Subs-Malay.mp4?rlkey=k3es3ear9v6wmere8q1fgs1pb&st=za1cimer&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E19
+https://www.dropbox.com/scl/fi/qj6z6h8d8byv6ar2hudah/FNP22-Suamiku-Anak-Mak-2026-EP19-Subs-Malay.mp4?rlkey=h2k5pnelxczzaj9j3ujt6cr3t&st=4nicsncz&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E20
+https://www.dropbox.com/scl/fi/dpn0h2pig8jz1uzzos83z/FNP22-Suamiku-Anak-Mak-2026-EP20-Subs-Malay.mp4?rlkey=08lslq24rb8cypjmwyp7snc01&st=s0xwmbds&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E21
+https://www.dropbox.com/scl/fi/y4sm6n2uf9mvg3xvrvm13/FNP22-Suamiku-Anak-Mak-2026-EP21-Subs-Malay.mp4?rlkey=nv3zggzkxqgt2j4a6u6bngfam&st=jczw1qp9&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E22
+https://www.dropbox.com/scl/fi/tdm3inwuo0l7gstyybqh6/Suamiku-Anak-Mak-2026-EP22-MalaySub.mp4?rlkey=72m5j9y3u22qhdpn1c3mcr6vx&st=3401d1l5&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E23
+https://www.dropbox.com/scl/fi/01na5nplihsk84qvubj66/Suamiku-Anak-Mak-2026-EP23-MalaySub-MVSVAP.mp4?rlkey=lpieeimmtj28t8cung64ri9dm&st=6bf7bd6x&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ej8om4duugwsr53eyuu7h/Suamiku-Anak-Mak.jpg?rlkey=3imkm19xjxpo0pfmi8edswdnk&st=2wgsbr4v&dl=1", Suamiku Anak Mak E24
+https://www.dropbox.com/scl/fi/i58ami0rwsx6z4llduxe8/FNP22-Suamiku-Anak-Mak-2026-EP24ends-Akhir-Subs-Mal.mp4?rlkey=6c653hr46rmcwh693vprluml8&st=bce8ajde&dl=1
 
 ##################### Menantu Tanpa Reda
 
@@ -5721,9 +5864,37 @@ https://www.dropbox.com/scl/fi/om7pw953ym3mq3qqlfai2/FNP22-Menantu-Tanpa-Reda-20
 https://www.dropbox.com/scl/fi/0nje58hmyigmi2h02f9xl/Menantu-Tanpa-Reda-2026-EP28-MalaySub.mp4?rlkey=c2w9cos5vlu47tt1o1fkniabs&st=kntrwomp&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E29
-
+https://www.dropbox.com/scl/fi/krf1o8ymqfw3sb0t2sxfo/FNP22-Menantu-Tanpa-Reda-2026-EP29-Malay.mp4?rlkey=it173f9aem3ahc7jzsn14zf1e&st=7z52ao1n&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E30
+https://www.dropbox.com/scl/fi/ky8gxcirqxopee0v564px/FNP22-Menantu-Tanpa-Reda-2026-EP30-Subs-Malay.mp4?rlkey=oxdtkb7kgt23kshtvwxowz909&st=aw7t5n22&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E31
+https://www.dropbox.com/scl/fi/c84300jcx7w2d7r6efl6a/FNP22-Menantu-Tanpa-Reda-2026-EP31-Subs-Malay-2.mp4?rlkey=bn7cpo5cy8j4aacrtpcwd45iw&st=uan3kpku&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E32
+https://www.dropbox.com/scl/fi/h4hvn654kknw901l1qi98/FNP22-Menantu-Tanpa-Reda-2026-EP32-Subs-Malay.mp4?rlkey=lgg7j5lk65ttret28nmbnskfg&st=cbkw4tl4&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E33
+https://www.dropbox.com/scl/fi/u8bg8yqnywoqvdjgid7c4/FNP22-Menantu-Tanpa-Reda-2026-EP33-Subs-Malay.mp4?rlkey=3hyjyf4q7e3md6jvocp2neqyi&st=u2w14lad&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E34
+https://www.dropbox.com/scl/fi/hvtirjhzqyvhtuydl5ym7/FNP22-Menantu-Tanpa-Reda-2026-EP34-Malay.mp4?rlkey=bjfsc10fkyysk33efb0u641at&st=yk6lm9x7&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E35
+https://www.dropbox.com/scl/fi/ezexnt3eiq4rt3o0wcz83/FNP22-Menantu-Tanpa-Reda-2026-EP35-Subs-Malay.mp4?rlkey=0snk0d0jo6s2ds8vt3f1ew8ka&st=vezv0a7z&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E36
+https://www.dropbox.com/scl/fi/3f0nx22fcgpfd72g3w4ow/Menantu-Tanpa-Reda-2026-EP36-MalaySub.mp4?rlkey=09grawgbyc3fbo5u3mwwoqfw7&st=es7lh17i&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E37
+https://www.dropbox.com/scl/fi/2tbq140zmmzxzrognbtc9/Menantu-Tanpa-Reda-2026-EP37-MalaySub.mp4?rlkey=bje7n10nu1ourkptoq7hykbpc&st=4w7an9na&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E38
+https://www.dropbox.com/scl/fi/njibku569tr8kzjxbd7ij/FNP22-Menantu-Tanpa-Reda-2026-EP38-Subs-Malay.mp4?rlkey=grmtpp49z5mea33y8sia2t75q&st=4ou8n7d6&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/zj0za8suu7h46s726q1qp/menantu-tanpa-reda.jpeg?rlkey=v854hgjlrar18s314qqi7840w&st=hy2bjagf&dl=1", Menantu Tanpa Reda E39
+https://www.dropbox.com/scl/fi/6sg3zrfqfn0t3fwj1n8if/FNP22-Menantu-Tanpa-Reda-2026-EP39-Subs-Malay.mp4?rlkey=kywr0prjfm1xm2azptymebr49&st=xu9z5pxy&dl=1
 
 
 
@@ -5769,9 +5940,10 @@ https://www.dropbox.com/scl/fi/9z871fbmxskemlv96r2m4/Gegar.Vaganza.Fantasia.2026
 https://www.dropbox.com/scl/fi/bwsrgl1bethjznigipc71/Gegar.Vaganza.Fantasia.2026.EP3.720p.WEB.MSM.mp4?rlkey=5v8x9url4x78mnrcbb0fkgrra&st=c5grd1j7&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/i6zzi7ae3a2k86z7w9ism/Gegar-Vaganza-Fantasia.jpg?rlkey=zcok2i9qaadrs0ondz0kdc2wq&st=u9z8v8it&dl=1", Gegarvaganza Fantasia E4
+https://www.dropbox.com/scl/fi/8ffrxqxrlv65c86d2qvxs/Gegar.Vaganza.Fantasia.2026.EP4.720p.WEB.MSM.mp4?rlkey=wcflvthi12y247qa5bzejhu6x&st=a3oqgsnc&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/i6zzi7ae3a2k86z7w9ism/Gegar-Vaganza-Fantasia.jpg?rlkey=zcok2i9qaadrs0ondz0kdc2wq&st=u9z8v8it&dl=1", Gegarvaganza Fantasia E5
-
+https://www.dropbox.com/scl/fi/gb4wich7u9eyn9t0h9tre/Gegar.Vaganza.Fantasia.2026.EP5.720p.WEB.MSM.mp4?rlkey=bdboyamcsv431iovsfww7m4cm&dl=1
 
 
 
@@ -5823,6 +5995,34 @@ https://www.dropbox.com/scl/fi/6wu60j53zoffjin6g5q41/Sepenuh-Hati-Rindu-2026-EP1
 https://www.dropbox.com/scl/fi/t47o19an0u1w3ax26nwsz/Sepenuh-Hati-Rindu-2026-EP15.mp4?rlkey=xdg4ievwxb8a1e1j9vmh1q2t2&st=rdtna3av&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E16
+https://www.dropbox.com/scl/fi/3ckkkin98u36kybsi5bgr/Sepenuh-Hati-Rindu-2026-EP16.mp4?rlkey=mtqzxvyy791r2f0f9n43opvkr&st=rxhaymi8&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E17
+https://www.dropbox.com/scl/fi/qaj1mj2flp5u0oh2w2u09/Sepenuh-Hati-Rindu-2026-EP17.mp4?rlkey=lt3zpcb7ixnrxwfqds5ge7c97&st=qfsdstmf&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E18
+https://www.dropbox.com/scl/fi/h0q1eko8f1qvtpfa99q6x/FNP22-Sepenuh-Hati-Rindu-2026-EP18-Malay.mp4?rlkey=fg5201ojlrplbt4i69si23t8f&st=bimqetkq&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E19
+https://www.dropbox.com/scl/fi/n91iwl2mj4qge3n816v3x/FNP22-Sepenuh-Hati-Rindu-2026-EP19-Malay.mp4?rlkey=9y63tuzgwq6bkubnury6grshu&st=wp2p9mru&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E20
+https://www.dropbox.com/scl/fi/tafui8c4edz85vedmg4dc/Sepenuh-Hati-Rindu-2026-EP20.mp4?rlkey=qbnm4bk06ca7nxchgg67fiuwy&st=bjaz5p2v&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E21
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E22
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E23
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E24
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/2kep9e262t7hcydh9mbgk/Sepenuh-Hati-Rindu.jpeg?rlkey=5kt30bwslj9g10v8ubek9b7gn&st=9a4gof64&dl=1", Sepenuh Hati Rindu E25
+
 
 
 
@@ -5920,104 +6120,125 @@ https://www.dropbox.com/scl/fi/m467u6ayv9v98k9ctfzem/FNP22-Cela-2026-EP12ends-Ak
 
 
 
+######################### Tertulis Kita Sampai Syurga
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E1
+https://www.dropbox.com/scl/fi/uff4e1nsp3alz76blsql9/1_5159039609862096952.mp4?rlkey=zzan9rfaiz46bis02ongdxfpa&st=u9i1flnk&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E2
+https://www.dropbox.com/scl/fi/reyz9bx1aqu6ywpyndft2/1_5159039609862097009.mp4?rlkey=npunsyx3svfuis2m32a98k5hb&st=6ciqzxct&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E3
+https://www.dropbox.com/scl/fi/b9ltlga1nazlsw63m1d6u/1_5159039609862097304.mp4?rlkey=io7e2az5fxii4qo04u3jxyr4n&st=x4nc7j0f&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E4
+https://www.dropbox.com/scl/fi/9svk4sv7ht3ebengdpzmq/1_5161487616666765105.mp4?rlkey=0a2kg5ydodn5myhmei5ln3a7j&st=ywldzunx&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E5
+https://www.dropbox.com/scl/fi/atgxjkrnofguers47js84/1_5165652055611672453.mp4?rlkey=m20dfvmfwrbjftt772mb45t5c&st=oy7p2cyj&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E6
+https://www.dropbox.com/scl/fi/n2nx12d3rih0qpe10x7y9/1_5179410583912450301.mp4?rlkey=otgxhelc9ergdt0mivyelm1v8&st=t3h6decr&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E7
+https://www.dropbox.com/scl/fi/pgn3yad20ajsuttdemlco/1_5179410583912450180.mp4?rlkey=wwbr7g9suikmjj4nuw7dpbze3&st=i0mf0urr&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E8
+https://www.dropbox.com/scl/fi/f6aqhzaeasa4mrxmmi8pi/1_5181662383726137558.mp4?rlkey=48eumjc2igvoybmv4p03xwadk&st=fnx2myqi&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E9
+https://www.dropbox.com/scl/fi/o37p6q5fuqnoaevj3cy59/1_5181683918692158871.mp4?rlkey=6vgpkwezs0d5dedjx5x953ktv&st=82ql14w1&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E10
+https://www.dropbox.com/scl/fi/5scjw58i3ls9ur4d9nn5n/1_5186438168315954779.mp4?rlkey=y2y9qpj7fcamyw1snvsdxu4ry&st=9pn3dvez&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E11
+https://www.dropbox.com/scl/fi/0le7pt12pz9gn8umrrzmr/1_4909173951772494273.mp4?rlkey=05mhoee6drsbn8pr43nryz2e0&st=ueivin5n&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E12
+https://www.dropbox.com/scl/fi/9upbklmvaplk0fl5zqyhy/1_4911425751586179880.mp4?rlkey=stc9nvpdz60f5oq1k8uhi2pp4&st=gfsu20lv&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E13
+https://www.dropbox.com/scl/fi/mr1sosn1densjwtupta14/1_4911425751586179992.mp4?rlkey=us2lcf5kpuz4ewqm8j9kbpi23&st=awiea6lk&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E14
+https://www.dropbox.com/scl/fi/p11v8xup0mjcaeh1ebfut/1_4915840776103004633.mp4?rlkey=d46hyi9wzik5orrawrvnkpuzk&st=1fzvjio4&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E15
+https://www.dropbox.com/scl/fi/gm8cko18y46b4mgevafoq/1_4917952718896629784.mp4?rlkey=4zddkfwjdtdr72sgf8rna997m&st=294gv143&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E16
+https://www.dropbox.com/scl/fi/81ea55acuwtz8ow8sqssv/1_4927077595960314746.mp4?rlkey=1wednne0wlvuj9shta6pi05m1&st=hufa7abb&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E17
+https://www.dropbox.com/scl/fi/0fi9fl4m1na567g2zoxkc/1_4931566081597769730.mp4?rlkey=pjpzyh2up3mmy04juu65ue14d&st=y7fb6zfr&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E18
+https://www.dropbox.com/scl/fi/q48fnsd0dqgdcrobxly6c/1_4936477552794406670.mp4?rlkey=f8n5louzsb05yd14b0u55azgn&st=u2vffcn1&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E19
+https://www.dropbox.com/scl/fi/50gzav3dyha5dat35hi7p/1_4936101764630841592.mp4?rlkey=sgayzai95mnsye8etimp11qan&st=rllp52q0&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E20
+https://www.dropbox.com/scl/fi/hmd0am0pbd5k0acs3wxs3/4_5805524950613762392.mp4?rlkey=jmjp5oqv3ch6barrcfradkqgu&st=5d0vjlku&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E21
+https://www.dropbox.com/scl/fi/mbehiydskg6twyyhkuxzm/1_4949783717959698694.mp4?rlkey=dp3fy1l0cz7foju3d12hxgos3&st=x6x81rmh&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E22
+https://www.dropbox.com/scl/fi/ueq8yn28tfwe9j72rohp4/1_4952035517773384089.mp4?rlkey=fvn6pm4ygilnwiuf4n9l32903&st=y74gpcst&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/lh71qnjuv6kvvrnm2blke/Tertulis-Kita-Sampai-Syurga.jpeg?rlkey=4dujiwytxzqgibiivriz0igdm&st=6kroweuz&dl=1", Tertulis Kita Sampai Syurga E23
+https://www.dropbox.com/scl/fi/vjklr8amysxh29bmcdgoy/1_4956275539552767012.mp4?rlkey=xueazrmz0ahjycm4j8y2cbtcv&st=ovdnyi2l&dl=1
 
 
 
-####################################### 1. Movie on November
+####################################### 1. Movie on Disember
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/eew3qlnn46z3nrns3bu35/Children-of-Heaven.jpg?rlkey=t3b95jyaak5mn3l0korf0pwqp&st=o6e8trbx&dl=1", Children of Heaven
+https://www.dropbox.com/scl/fi/zzzlwpm0estzzq4zsqdi0/Children.of.Heaven.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=rcdomldeszyx7cdwrcf3gq3ms&st=udqkecwy&dl=1  
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ugi4e4mx8vonaigq13xan/Whalefall.jpg?rlkey=f6ykyzwzulh4w3fecq3zl7svu&st=5tci4cy0&dl=1", Whalefall
+https://www.dropbox.com/scl/fi/rsrtll0fzyz2gurmstts8/Whalefall.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=pa9keoacawxuyv5isgb8kerjy&st=0u7gzqyz&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/yoe5sxi00vznmhlwf2ysu/MV5BNGJlYzM3NDYtODRmYS00YzY1LTg2MzgtNzZlYWQ3Mzc0MmVhXkEyXkFqcGc-._V1_.jpg?rlkey=aww6ykj9csvpmac2x8vw94oz4&st=t0d798jr&dl=1", Secrets
+https://www.dropbox.com/scl/fi/493yy4t7tt8lmy40ge3pk/4_5803290596957233487.mp4?rlkey=ydp75j96kpaudxguea0rldp9a&st=8zqe6zb1&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/r71t4wr8o6qrctdkcw21c/drishyam-3.jpeg?rlkey=pmrn4fi0rbrc1933xgeftlx9q&st=i94qg9cx&dl=1", Drishyam 3
+https://www.dropbox.com/scl/fi/a69luuapv195soxdh06dd/Drishyam.3.2026.720p.MalaySub.HHH.mp4?rlkey=bepzr7b2sevdc7r1lvhf1q221&st=vjdd01hs&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E1
+https://www.dropbox.com/scl/fi/yjoqdpzqwroh2b5rdojz3/VisionQuest.2026.S01E01.720p.MalaySub.MSM.mp4?rlkey=6lf29sad2ktl5t80chancq239&st=p6evffqb&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E2
+https://www.dropbox.com/scl/fi/3k8xx4xx1vdebzievmdre/VisionQuest.2026.S01E02.720p.MalaySub.MSM.mp4?rlkey=ml7pcfwcses5t3pf5xp4sixh9&st=zsq594fo&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E3
+https://www.dropbox.com/scl/fi/7hlj6yzszwzdwocchdpoh/VisionQuest.2026.S01E03.720p.MalaySub.MSM.mp4?rlkey=o5lfweyl5axagvv0n0x7o7kq3&st=ux0q9yj8&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E4
+https://www.dropbox.com/scl/fi/yai5x32dx0our7zqvx11f/VisionQuest.2026.S01E04.720p.MalaySub.MSM.mp4?rlkey=csby5aly063i1pon2jwm4l27f&st=93jwj6vg&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E5
+https://www.dropbox.com/scl/fi/rvl2mgoa1l74r8qjjnmjl/VisionQuest.2026.S01E05.720p.MalaySub.MSM.mp4?rlkey=az16s2mukwtj62004qgpj2315&st=jokuqwn3&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E6
+https://www.dropbox.com/scl/fi/58rxiz9lyv7oagbcqrbd5/VisionQuest.2026.S01E06.720p.MalaySub.MSM.mp4?rlkey=pmlx88qxd8k92uc4eb4hzsa7j&st=lgwr9v5m&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E7
+https://www.dropbox.com/scl/fi/bmh6nd8tfv1z72prxynpg/VisionQuest.2026.S01E07.720p.MalaySub.MSM.mp4?rlkey=qd2i9mv530swbazq7j8x1i49i&st=fdke7tw5&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/83zfp0ewi9ki7itd2655r/VisionQuest.jpg?rlkey=cyz4ho6a0a1dqi5j70s4czh6l&st=w95ewtxp&dl=1", VisionQuest E8
+https://www.dropbox.com/scl/fi/gqq1plqe4ws3m41yb3jtr/VisionQuest.2026.S01E08.END.720p.MalaySub.MSM.mp4?rlkey=pnitpc13t6es6ocditnzqy7np&st=e7msw2jp&dl=1
 
 
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/yeaskizar5f81sxw43ath/resident-evil.jpg?rlkey=9yae56rj4eauossbphyzeuthn&st=cevxspei&dl=1", Resident Evil 2026
-https://www.dropbox.com/scl/fi/rrgojy0yl69qwt4wdjl4b/Resident.Evil.2026.mp4?rlkey=u68ewi4pad8709z59l48lqpii&st=qr4nrb04&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/bkzguia6ciw5ygym0pzd6/siccin-9.webp?rlkey=g9lrarfv3r1uireghfsojm53f&st=24gm4e66&dl=1", Siccin 9
-https://www.dropbox.com/scl/fi/i60j7j99vq2srqseaxv8e/Siccin.9.2026.mp4?rlkey=nx1epss1hge6r5m20ephkwjao&st=dhofyfvi&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/5qpd8s889fz6euuxlmvgh/thai-fighter.jpg?rlkey=xc43y7z24r4juz07y72jikqqk&st=zqurt3bd&dl=1", Thai Fighter
-https://www.dropbox.com/scl/fi/zmkeg82tq19e3l1wzghw9/Thai.Fighters.2026.mp4?rlkey=s8z77e0miwasbz2n8zc1lkb06&st=no313dnn&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/9pcgmwvng0krhmihnjs24/magudam.jpeg?rlkey=gxaovokwdut5iduxgsei706qd&st=qtb90lmn&dl=1", Magudam
-https://www.dropbox.com/scl/fi/vrsyzesifsjdlc2l80orf/Magudam.2026.mp4?rlkey=2o0zw80meryzdv3yqsinuc6s3&st=xkh8xumo&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/bljnt4x04iwpqyxmtirwb/Apocalypse.Z.New.World.jpg?rlkey=lnhej52plmpeu8hu0n5w6n692&st=4eocatc4&dl=1", Apocalypse Z New World
-https://www.dropbox.com/scl/fi/d0n88fef34u2t6kk2tawv/Apocalypse.Z.New.World.mp4?rlkey=68e0po8c6mjkr5icniyzuo0cy&st=nl5an0xo&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/gmd12tj41p8anuscykup3/Beware.Boiuna.jpg?rlkey=qd8zhyfui2t62a6wmh8q4qhdd&st=frrf3he3&dl=1", Beware Boiuna
-https://www.dropbox.com/scl/fi/qt02d1a7f6jf5x34lzifk/Beware.Boiuna.2026.mp4?rlkey=00dr7vezyeqrfp9aw2x1h9kpf&st=fjx2up2u&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/pi3surzxs21acktksi5pz/Dosa.Penebusan.atau.Pengampunan.jpeg?rlkey=wjzjc76wuqqt94f6lb5iwz3o2&st=s5zfbgwm&dl=1", Dosa Penebusan atau Pengampunan
-https://www.dropbox.com/scl/fi/3mqtfxj71u9evw5rfa707/Dosa.Penebusan.atau.Pengampunan.mp4?rlkey=tp8zy9to8uwdpiznqxx1a9y1r&st=ey4swstd&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/nlj7vie7uzzxibj2pom3l/ain.jpg?rlkey=fzqjhqyrv0u80g36wz20vy60g&st=fo2r9eae&dl=1", Ain
-https://www.dropbox.com/scl/fi/xjs4k6da01ya94f0hvtfe/Ain.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=wd6pzxddn4xvhutrdkgc0fuop&st=xwlupc9h&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/ue37rdgjj5nvur5yy23um/The.Mongoose.jpg?rlkey=g3bk7x9o206ok5hx7pbeol08f&st=ptn3lvob&dl=1", The Mongoose
-https://www.dropbox.com/scl/fi/1u32ebu002jafoj6dg4v1/The.Mongoose.mp4?rlkey=wn2vfuisfy3vrd15jfeqfdfgh&st=a265ezcj&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/y64q2mtj6qtq444m5dnkf/Petaka.Gunung.Welirang.jpeg?rlkey=nqcf7pu6txk7un0mvnechk3l6&st=5y3dnm7u&dl=1", Petaka Gunung Welirang
-https://www.dropbox.com/scl/fi/1fet5a6m2jy175nimlqpk/Petaka.Gunung.Welirang.mp4?rlkey=5gzygi28jjb52lu322f5f0r6e&st=v1x3owdf&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/79r10hyuctji16txbr5jr/Chelot-Social-Media-1080-X-1350-px-H-M-1.jpg?rlkey=2fpsg9sodmgd73roq92nbuysn&st=75u9tibx&dl=1", Chelot
-https://www.dropbox.com/scl/fi/pm9gu280iivmx726tqpyx/5_6300777977407873582.mp4?rlkey=lzbb0xue269otc02xzyj88pi7&st=fo20hlqg&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/1d69890r2bgy3mtinoofv/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc-._V1_FMjpg_UX1000_.jpg?rlkey=mo477hd5qfu4cv1ql0a1oyqnv&st=t4e49neg&dl=1", The Odyssey 2026
-https://www.dropbox.com/scl/fi/k7kykejp8n4ivlsbjzve6/4_6016991131470931426.mp4?rlkey=b8nbtozc7uwltf0tdpx0fd1ee&st=2inlgw2c&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/tel3hiwl3zsahckuetkhf/MV5BMzYwNmI5YmQtNGJkNi00NjFjLWI4N2MtNGZlZmQwN2E0NTU4XkEyXkFqcGc-._V1_.jpg?rlkey=avmsphz3o98nhqd1xd6mmd9p0&st=mzkew737&dl=1", The Keris
-https://www.dropbox.com/scl/fi/4958fc12cm0niht9as37f/4_6019572101873148242.mp4?rlkey=i3c56vkvl7jmp290adephqej8&st=65lvkoqb&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/kvyp28507g0jaye8667tf/Neerja_Poster.jpg?rlkey=dvm8z9hcfm16s2xcnhi1w44fw&st=uw6fsqro&dl=1", Neerja
-https://www.dropbox.com/scl/fi/gze44dep676k3ak9lz4va/4_5924717010406607717.mp4?rlkey=8huro9gacxu6c4k7cv4sc5q3r&st=yhg2544r&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/1ncprq7u8b8pw8n26iwwd/the-foreigner.jpg?rlkey=6adlz916xgho5n5i6zaf1ziav&st=6hlj2kky&dl=1", The-Foreigner
-https://www.dropbox.com/scl/fi/5n7lga4vlu9szsyik8dfx/The-Foreigner-2017-Subs-Malay.mp4?rlkey=1r07zndh2xsxknzxhtq4k875g&st=9aheo6h5&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/fqxxkhb8rjus33qh310fn/402-Rumah-Sakit-Angker-Korea.jpg?rlkey=run20ih6ky3pp9up2ovd0qw54&st=mxns5u9n&dl=1", 402 Rumah Sakit Angker Korea
-https://www.dropbox.com/scl/fi/8v7hz7e1q4zf27ln9jeze/402.Rumah.Sakit.Angker.Korea..mp4?rlkey=guau21xyv5qdxfjdq5ornw0dh&st=tlwy44wk&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/fczl39fd52us8qyaq4myh/the-samurai-and-the-prisoner.jpg?rlkey=j0536kpv14tuayk76z3ten3o7&st=iwghwsov&dl=1", The Samurai and The Prisoner
-https://www.dropbox.com/scl/fi/fzooungpwu2565p1bdvul/The.Samurai.and.the.Prisoner.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=9xc6gwugdkkrofimhcq4pkiu0&st=s0o08dun&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/3g7c86mzkn73a4y92g6m9/adidas-vs-puma-the-brothers-feud.jpg?rlkey=f8emzdaeyzurgt6puughs7wfb&st=aiovk4eh&dl=1", Adidas vs Puma :The Brothers Feud
-https://www.dropbox.com/scl/fi/cpw1hk8gj9a6h8lrh67ex/Adidas.Vs.Puma.The.Brothers.Feud..mp4?rlkey=hsk50rykctmkl7klqrd6ot4rq&st=ttuxdpom&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/fgbym1xuy0fb4bt0vrw39/MV5BMzZhNGQ3ZmYtODllNS00Njc2LTg2MmItYWI2ZWUwMWQwNGNiXkEyXkFqcGc-._V1_.jpg?rlkey=nr66raaqvl91nylhwnt2ggcap&st=v7884rnh&dl=1", Jailer 2
-https://www.dropbox.com/scl/fi/ljay8z872tisu1fvtf7hr/4_6028096379300093959.mp4?rlkey=3ud73hump6ae9sqlyvxp3k0wk&st=it0vabd9&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/4tc8696t7n1d9lhp4tw54/Avengers_Endgame_Encore_poster.jpg?rlkey=ta1ejchtarppg773gia8a4b80&st=qcq8bllp&dl=1", Avengers Endgame: Encore
-https://www.dropbox.com/scl/fi/rmo6gv3ieaxz3rx93xqwa/4_6032786844364579431.mp4?rlkey=gofleatrdq4yd1ktatxlq8nur&st=k7stox3r&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/avfn2c49xsvoin8psdn96/fb_img_1794742302399.jpg?rlkey=qihrzvjkdvno5bgimk2qbivdm&st=orv6ipes&dl=1", Daayra
-https://www.dropbox.com/scl/fi/v9lwethp2goxep2y1hlz3/4_6037470029459496933.mp4?rlkey=ksga8ik49fkvy3k1htlb9jwd2&st=a5r4hnj8&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/77m8s863mg26gri4ygltx/images.jpeg?rlkey=mw6flvogfktz68afgh53rba0l&st=fzevi8lg&dl=1", Tikus
-https://www.dropbox.com/scl/fi/53cpzejv429ut6t3lxkqi/4_6039495420072172978.mp4?rlkey=pf2w3hpbl7rtqamsga33o0roh&st=4l3mrxsj&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/615rn43y2q05lowt1lj5e/MV5BMzU0NDY0NDEzNV5BMl5BanBnXkFtZTgwOTIxNDU1MDE-._V1_.jpg?rlkey=retk9utf361m0xrcxkfnytyeg&st=41pzt6sx&dl=1", The Hobbit
-https://www.dropbox.com/scl/fi/i478kxxzhvul6vr9cnw7c/4_5863717591356281204.mp4?rlkey=4npy19f78uuanooxibllgns3w&st=ohf1gnag&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/dgez3ygw2x49s0a8384uc/Ranabaali.2026.jpg?rlkey=59ft5bmvz796cseaup1i5inqq&st=rew8sjcy&dl=1", Ranabaali
-https://www.dropbox.com/scl/fi/59je7jq0f2t6p8hurwo8n/Ranabaali.2026.720p.MalaySub.HHH.mp4?rlkey=buteur1e2efi2ujnypawod24k&st=qds0uyyr&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/5oidf01f2dogcw972k5kt/Blind.Game.2026.jpg?rlkey=jeadnqnjylduxxvqvztxssyig&st=pg23aq7e&dl=1", Blind Game
-https://www.dropbox.com/scl/fi/gb22hn6p1u5ja5dr98x1k/Blind.Game.2026.720p.MalaySub.HHH.mp4?rlkey=x2czwugntxftn9ab4ttjcg9q0&st=gnb8qtl4&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/gbgdjd17ldosgcohns3su/The.Beast.2026.jpg?rlkey=fj506yvudnmph2gmcihxtzb6b&st=jbt1i0d7&dl=1", The Beast
-https://www.dropbox.com/scl/fi/jhlietkdtymrniixlkhnn/The.Beast.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=8l903m35ol270d5nfmzw881h4&st=b4d3eiik&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/mftgf01uw5okiw7oh5rl7/Street-Fighter-movie-2014.jpg?rlkey=60jflibdf58j1svbav86s1bp9&st=z83izpej&dl=1", Street Fighter: Assassin's Fist 2014
-https://www.dropbox.com/scl/fi/p6snjmu8zb8w3fmnjqr0e/Street-Fighter_-Assassin-s-Fist-2014-_Malay-Sub.mp4?rlkey=vsg2trhlasmp7p39mobg7fzc0&st=uqttyta6&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/01x0b33g058vb15jxf1e7/the-witch-part-2.jpg?rlkey=sk434smsfe0e28kihtyu0rpiy&st=42u8pklj&dl=1", The Witch Part 2: The Other One
-https://www.dropbox.com/scl/fi/s3n32xzij140bfve3x7nf/The-Witch-Part-2-The-Other-One-2022-720p-BluRay-MalaySub.mp4?rlkey=0eg3i6ws85ppcgrecsw2j2s7x&st=zxgaw53e&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo="https://www.dropbox.com/scl/fi/5v734srrfuu5xfntfmhks/tumbal-darah.jpg?rlkey=3kiu5dlawyec7udzh3lro64dh&st=m1ylkl3p&dl=1", Tumbal Darah
-https://www.dropbox.com/scl/fi/gc08xcbtg5h14gbp605lz/Tumbal.Darah.2024.720p.MalaySub.WEB.MSM.mp4?rlkey=cw1wswu1fq7vnim9av76praem&st=tgumgqv1&dl=1
-
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo=" ",
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
 
 
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo=" ",
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
 
 
-#EXTINF:-1 group-title="1. Movie on November" tvg-logo=" ",
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
 
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 

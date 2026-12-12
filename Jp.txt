@@ -5,6 +5,13 @@
 https://iili.io/CN3tDy7.png
 
 ######################## HOT CHANNEL 
+
+@#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="HOT CHANNEL",20:30 Gegar Vaganza Fantasia (GV13)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=794848d878e10fab209059c0e6942010:961c77438e111f20abd3db96f88cdfd2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd
+
 ##100
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="Astro30" group-title="HOT CHANNEL" tvg-logo="https://i.ibb.co/kgS3n1Kx/Astro-30-CH-100-Logo.webp",100 Anniversary 30 HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -134,8 +141,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://abeott.short.gy/VIf9
-https://linears2-playback.astro.com.my/vsg/41wc5VAtQwQY4FAxSraTsyyswyNp3OfhAjHb679lAwS74=eQG-/dash-wv/jitp-linearwm/5099/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41wc5VAtQwQY4FAxSraTsyykKQkR7WfZd-GSOfRG0xB4E=N1RZ/dash-wv/jitp-linearwm/5099/default_primary.mpd
 
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroArenaBola" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36

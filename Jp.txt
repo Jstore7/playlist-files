@@ -141,7 +141,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41wc5VAtQwQY4FAxSraTsyykKQkR7WfZd-GSOfRG0xB4E=N1RZ/dash-wv/jitp-linearwm/5099/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIHxMSUPgjCNMBTB--lQegS0=Y38_/dash-wv/jitp-linearwm/5099/default_primary.mpd
 
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroArenaBola" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -194,7 +194,7 @@ https://linears2-playback.astro.com.my/vsg/41Fpog-3qfA9fKJPflLpt_O6rHgAOlvSm7Iqx
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TxVBP35HZ7UMSOGbf5ovzA", "kid":"90mrcfInmZv7CY9zNZqsEA" } ], "type":"temporary" }
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSMxQs3Na5nMvFTE1BUPkRgU4=nZJ3/dash-wv/jitp-dashisowm/601/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSM4pqlG0OSnpEEM5RqJCxJmA=PNet/dash-wv/jitp-dashisowm/601/default_ott.mpd
 
 
 ##812
@@ -206,7 +206,7 @@ https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSMxQs3Na5nMvFTE1
 #KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
 #KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41EeTY1xEozLN9Btg1xCYKrnrKKWV70jwpcdATlu8gLFk=qnv1/dash-wv/jitp-dashisowm/2104/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41EeTY1xEozLN9Btg1xCYKrlgfcsM8CfQLE1TQfk4m0-Y=Nk7p/dash-wv/jitp-dashisowm/2104/default_ott.mpd
 
 
 

@@ -134,7 +134,8 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAICJuOieNnS4W1dwOuL-zGpI=N7kz/dash-wv/jitp-linearwm/5099/default_primary.mpd
+https://abeott.short.gy/VIf9
+https://linears2-playback.astro.com.my/vsg/41wc5VAtQwQY4FAxSraTsyyswyNp3OfhAjHb679lAwS74=eQG-/dash-wv/jitp-linearwm/5099/default_primary.mpd
 
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroArenaBola" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36

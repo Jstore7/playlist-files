@@ -62,7 +62,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIHxMSUPgjCNMBTB--lQegS0=Y38_/dash-wv/jitp-linearwm/5099/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIHZUQUWnCVRk00zr9n1jodY=nlOR/dash-wv/jitp-linearwm/5099/default_primary.mpd
 
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroArenaBola" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -72,7 +72,7 @@ https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIHxMSUPgjCNMBTB
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-http://31.42.176.223/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43
+http://31.42.176.223/live.ts?channelId=133062&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 ##http://22.otttv.site:2095/live/dw0796/96112098/912889.ts?token=GEFeAEAMEQ5EV1wABF0FAgsBAANRAQNTDlYDCwMCAABRAQVWB1BWV1URFUcSTBRRUgg6WwEVC1gGAggKWBpAFhAGRD5aABEORAIJVFgNUBYfRxFbCFITWwYHCQRZB1pWUVYaQ0MNVxZcEQhWUQlTFh9HAEoRUkMPVlxvVgRACwAGQQwPRghfGERcVzoFXQtVXQFHCEcHE00VWUNCQwwMFg8PGkNRDUdGB0dcR1saVwIFVkceR1ReFFlEQktDDEA2MEEaQ1YcR1EIQFAKDxpcFkcWRx5HXkI+RVVDRhNTAw4GERRbEVQRGEReWB0+WwlaXQAGRgxYXxIVChIAQxpADgwNXxVcFmxED1cbX0MJVAwEXUdP
 
 ##804
@@ -83,8 +83,7 @@ http://31.42.176.223/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://abeott.short.gy/VIf2
-https://linears2-playback.astro.com.my/vsg/41ujeC-ChzEv7nqcHFinvnbx8hOmca_TW8ICF_Suh8KxU=ah39/dash-wv/jitp-linearwm/5100/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41g81K6liQg0QcvYtKd5BTh142O-nEFr4CEkdaZSJE7b0=JyZL/dash-wv/jitp-linearwm/5100/default_primary.mpd
 
 
 #EXTINF:-1 tvg-id="804.astro" ch-number="804" tvg-logo="https://i.ibb.co/4Wk65pX/Astro-Arena-Bola-2-2024.png" group-title="SPORTS",804 Arena Bola 2 HD (Not 24H)
@@ -109,6 +108,11 @@ https://linears2-playback.astro.com.my/vsg/41Fpog-3qfA9fKJPflLpt_O6rHgAOlvSm7Iqx
 
 ##811
 #EXTINF:-1 tvg-id="AstroPremierLeague" tvg-name="Astro SuperSport HD" ch-number="811" tvg-logo="https://i.ibb.co/6cMp29gT/Astro-Premier-League-1-2024.png" group-title="SPORTS",811 Premier League HD (Not 24H)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+
 ##https://abeott.short.gy/main
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash

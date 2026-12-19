@@ -114,7 +114,7 @@ https://linears2-playback.astro.com.my/vsg/41B_rtBCzan4Oaj5XZgYrzyGhxGB8auoyQ9-s
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TxVBP35HZ7UMSOGbf5ovzA", "kid":"90mrcfInmZv7CY9zNZqsEA" } ], "type":"temporary" }
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41GrJ65wRclifUCOC5f4QWSgtFMf5fGYW7E-WtAkbSs-w=--7w/dash-wv/jitp-dashisowm/601/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg-lsX6ntDk3v5ErYJqD9XkM=YW9x/dash-wv/jitp-dashisowm/601/default_ott.mpd
 
 
 ##812
@@ -126,7 +126,7 @@ https://linears2-playback.astro.com.my/vsg/41GrJ65wRclifUCOC5f4QWSgtFMf5fGYW7E-W
 #KODIPROP:inputstream.adaptive.license_key=537a246e0284449a862dfd4dc43b7c79:f3829c61a21ceae05ee5d5260679c210
 #KODIPROP:inputstream.adaptive.license_key=c1dc92f0789f112503c0db3bde2f1210:ddfa6e8d549b4d5177a9cade7f9a0b23
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; ZTE A7030 Build/RP1A.201005.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41kO2-E1e0YiRhhx-8IjU7RrGxn_EhGxpvs4foVf48kJg=AHKy/dash-wv/jitp-dashisowm/2104/default_ott.mpd
+https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMnay-QdiTr_D8yDJe6ppkfV0=L5J6/dash-wv/jitp-dashisowm/2104/default_ott.mpd
 
 
 

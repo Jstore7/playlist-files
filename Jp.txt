@@ -487,19 +487,10 @@ https://3f4b9dde8740443b9b90459fc7b67cdd.mediatailor.us-east-1.amazonaws.com/v1/
 ############################## MYTV CHANNEL
 
 
-#EXTINF:-1 group-logo="" tvg-name="Premier League TV" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="Sports",04:00 Arsenal vs Real Madrid
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTINF:-1 group-logo="" tvg-name="Premier League TV" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="Sports",[ LIVE ] Premier League 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.6972359084 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"6XdhQfnpSSc6BysOA1Bwqw","kid":"1ItgiCU8RD65TSfLeCj3Bw"}],"type":"temporary"}
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein1)/master.mpd?hdntl=st=1796799572~exp=1796889572~acl=/Content/DASH/Live/channel(Bein1)/*~id=HrCLHfW4Q4p7MuPJiVus9RAhLf3117WalH3zHWXdz1AI4w~hmac=6f356cfe7829406fd9cbf7268d1b49761d47a56c1f72ef5aac74f888614de5df
-
-#EXTINF:-1 group-logo="https://i.ibb.co/672WTf9X/abeott.png" tvg-name="Premier League TV" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="Sports",04:00 Liverpool vs FC Porto
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"BCohvyNspymx40PtbgpjNw","kid":"IMiE747Saydi+LGnjy0ZEA"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=(Mozilla/5.0 (Android; Android 7.1.1; LG-H900 Build/NRD90C) AppleWebKit/535.26 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_primary.mpd
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?
 
 
 

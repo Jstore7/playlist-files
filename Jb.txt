@@ -6,14 +6,7 @@ https://iili.io/CN3tDy7.png
 
 ######################## HOT CHANNEL 
 
-@#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="HOT CHANNEL",20:30 Gegar Vaganza Fantasia (GV13)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=794848d878e10fab209059c0e6942010:961c77438e111f20abd3db96f88cdfd2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd
-
-##100
-#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="Astro30" group-title="HOT CHANNEL" tvg-logo="https://i.ibb.co/kgS3n1Kx/Astro-30-CH-100-Logo.webp",100 Anniversary 30 HD
+#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-logo="https://i.ibb.co/d0vtn8SY/41de7763b09c771b14c8eb302b9bc4d2.gif" group-title="HOT CHANNEL",20:30 Gegar Vaganza Fantasia (GV13)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=794848d878e10fab209059c0e6942010:961c77438e111f20abd3db96f88cdfd2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
@@ -29,7 +22,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 https://linears2-playback.astro.com.my/vsg/41bz8MBcTyDo_hWKAvOtSLNU5oAUvaIZYtIFEOev5W5Bo=uxyn/dash-wv/jitp-dashisowm/2606/default_ott.mpd
 
-#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroCeria" tvg-name="CERIA HD" group-title="HOT CHANNEL" tvg-logo="https://i.ibb.co/ycDN5VtK/Astro-Ceria-2024.png" ch-number="611",611 Ceria HD (Not 24H)
+@#EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroCeria" tvg-name="CERIA HD" group-title="HOT CHANNEL" tvg-logo="https://i.ibb.co/ycDN5VtK/Astro-Ceria-2024.png" ch-number="611",611 Ceria HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -62,7 +55,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41JJKgymWDJm_awiWUUFZAIF12YC57smHWRgL15nrLU4I=2n6H/dash-wv/jitp-linearwm/5099/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/419enD26JB558vmMDQVuD4fNju4knkiDjXH6NUFvXxAg4=ppAe/dash-wv/jitp-linearwm/5099/default_primary.mpd
 
 #EXTINF:-1 group-logo="https://iili.io/CN3tDy7.png" tvg-id="AstroArenaBola" tvg-name="ARENA BOLA" group-title="SPORTS" tvg-logo="https://i.ibb.co/DRvRqg9/Astro-Arena-Bola-1-2024.png" ch-number="803",803 Arena Bola HD (Not 24H)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -83,7 +76,7 @@ http://31.42.176.223/live.ts?channelId=133062&uid=18357&deviceSn=C1570EC43E0EE&d
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; Philips Google TV TA7 Build/RTM5.220609.199; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41g81K6liQg0QcvYtKd5BTh75bG13djYyy5JWL6242YLw=m4S2/dash-wv/jitp-linearwm/5100/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41mXiN1QxiXW5KQY7G540i-jaIuo3fI7yFHytJ10v296g=IjY6/dash-wv/jitp-linearwm/5100/default_primary.mpd
 
 
 #EXTINF:-1 tvg-id="804.astro" ch-number="804" tvg-logo="https://i.ibb.co/4Wk65pX/Astro-Arena-Bola-2-2024.png" group-title="SPORTS",804 Arena Bola 2 HD (Not 24H)

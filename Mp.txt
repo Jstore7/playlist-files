@@ -5561,6 +5561,18 @@ https://www.dropbox.com/scl/fi/hcwue6o1qmigl5kkh549g/Gerak-Khas-2-0-2026-EP22.mp
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E23
 https://www.dropbox.com/scl/fi/6o33on8ptxiqfc59e2lcw/Gerak-Khas-2-0-2026-EP23.mp4?rlkey=agqfmtvplod4nkjr6v5x75i0v&st=cf8yu31o&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E24
+https://www.dropbox.com/scl/fi/7yte1mkcdngze2hdt53zn/Gerak-Khas-2-0-2026-EP24.mp4?rlkey=frfzdcjm4shyy17mny6bnxz75&st=6r55n3x4&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E25
+https://www.dropbox.com/scl/fi/8ptc9qq8jlj6j1655oy9s/Gerak-Khas-2-0-2026-EP25.mp4?rlkey=mruq5eepbrcw1wwm1mjpabwfg&st=v41cef44&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E26
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/uxxlckvppdo68cnnnydem/Gerak-Khas-2.0.jpg?rlkey=r54p4ark901z5lr2jh69s9fmx&st=l2ni1hjw&dl=1", Gerak Khas 2.0 E27
+
+
 ##################### Kilauan Emas Selebriti
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/d4f9ilx87w06qx62bbt8e/kilauan-emas-selebriti.jpeg?rlkey=cf54y8cxmnvx1mm05e9hu06ut&st=ah1hur3f&dl=1", Kilauan Selebriti E1
@@ -5980,7 +5992,7 @@ https://www.dropbox.com/scl/fi/gb4wich7u9eyn9t0h9tre/Gegar.Vaganza.Fantasia.2026
 https://www.dropbox.com/scl/fi/9p4ledle96oxomvzxbyfg/Gegar.Vaganza.Fantasia.2026.EP6.720p.WEB.MSM.mp4?rlkey=b6qekm4flfxfkdsm8tod12z4e&st=elaa81lh&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/i6zzi7ae3a2k86z7w9ism/Gegar-Vaganza-Fantasia.jpg?rlkey=zcok2i9qaadrs0ondz0kdc2wq&st=u9z8v8it&dl=1", Gegarvaganza Fantasia E7
-
+https://www.dropbox.com/scl/fi/g0vxmd3fqrui3qob3jy94/Gegar.Vaganza.Fantasia.2026.EP7.720p.MSM.mp4?rlkey=thq9km6ebzn8tpb6m2aqcqm3z&st=ysgrwmz6&dl=1
 
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/i6zzi7ae3a2k86z7w9ism/Gegar-Vaganza-Fantasia.jpg?rlkey=zcok2i9qaadrs0ondz0kdc2wq&st=u9z8v8it&dl=1", Gegarvaganza Fantasia E8
 
@@ -6090,19 +6102,6 @@ https://www.dropbox.com/scl/fi/jrdmafm2y4ymnl5l7cdx2/The_Hidden_Hand_2026_S01E11
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E12
 https://www.dropbox.com/scl/fi/3y10pzahpgkg827w5uw02/The_Hidden_Hand_2026_S01E12_1080p_VIU_WEB_DL_AAC2_0_H_264_snomyuoua.mkv?rlkey=0ojid9k6cbgiu9pngk95d31ll&st=s81chcb4&dl=1
 
-#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E13
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E14
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E15
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E16
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/riv87wwiv4ljwpebttp9l/The-Hidden-Hand-Dia-Perempuan-Sialan.jpeg?rlkey=jjfobsxexecodhf00ph9at50q&st=oqokdzoh&dl=1", The Hidden Hand E17
 
 
 
@@ -6275,6 +6274,43 @@ https://www.dropbox.com/scl/fi/7h0d8zom09m0txhoi3j96/Simpan-Saja-Suamimu-Itu-202
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/ta9aybpyijja84hs9zhn3/simpan-saja-suamimu.jpeg?rlkey=vacbnq1qkuhcchxjhh8dh47lc&st=45yd1qe9&dl=1", Simpan Saja Suamimu E13
 
 
+######################## Dua Nyawa
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E1
+https://www.dropbox.com/scl/fi/t8zies3wbr7pxvtrvqzwl/FNP22-Dua-Nyawa-2026-EP01-Subs-Malay.mp4?rlkey=3sl9guopnn5tune132mizmad1&st=i2sn4tzb&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E2
+https://www.dropbox.com/scl/fi/t63dwg6jjjxd8dobkve00/FNP22-Dua-Nyawa-2026-EP02-Subs-Malay.mp4?rlkey=0ark9r1c3pfx3dejn1y1jxxjb&st=rw8v0mik&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E3
+https://www.dropbox.com/scl/fi/4dpk52jhln9cgy1fp9yxy/Dua-Nyawa-2026-EP03-1080p-MalaySub-MVSVAP.mp4?rlkey=ccoavudlz3g48okxwv71u6zp3&st=d6x5s9vs&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E4
+https://www.dropbox.com/scl/fi/l5k9su39q7op23952bhov/FNP22-Dua-Nyawa-2026-EP04-Subs-Malay.mp4?rlkey=0p6xcpaivlp00qzsjrbwmisou&st=pmyp8pob&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E5
+https://www.dropbox.com/scl/fi/99j7fuwrxz8afllmts59a/FNP22-Dua-Nyawa-2026-EP05-Subs-Malay.mp4?rlkey=p59uvkw75l0mc6qpmvi8ucn51&st=qgvbqu19&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E6
+https://www.dropbox.com/scl/fi/ypjvwzqoceno27m82gcyx/FNP22-Dua-Nyawa-2026-EP06-Subs-Malay.mp4?rlkey=kneocmt4wz62z3wr7s64kysfj&st=mh8zwrwp&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E7
+https://www.dropbox.com/scl/fi/ew666v0gmdppfixc5bvd6/FNP22-Dua-Nyawa-2026-EP07-Subs-Malay.mp4?rlkey=k6157omot126wwz809z2st5f0&st=gzdnpqtv&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E8
+https://www.dropbox.com/scl/fi/dte5e6hda80j3hkn00yq7/FNP22-Dua-Nyawa-2026-EP08-Subs-Malay.mp4?rlkey=lqacesf3b8479amfqml8xjc0o&st=1ni8mql8&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E9
+https://www.dropbox.com/scl/fi/btecn4vxk8wug3zeazkbu/FNP22-Dua-Nyawa-2026-EP09-Subs-Malay.mp4?rlkey=xh8kitete4q813o0m2tvgrpjw&st=3q2seiq4&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E10
+https://www.dropbox.com/scl/fi/corqfxpxnyohg4sg3eigr/FNP22-Dua-Nyawa-2026-EP10-Subs-Malay.mp4?rlkey=9mmroryrqhzhj940mmnkmszdh&st=oq05i3uo&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E11
+https://www.dropbox.com/scl/fi/z7cqjxom3x56vtjlbuprm/Dua-Nyawa-2026-EP11-MalaySub.mp4?rlkey=q7mbje6f9ara5254wb02lybv3&st=knj17c3w&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Jstore -Drama On-Going" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/m5blslsbg1ib97d6i32z1/dua-nyawa.jpeg?rlkey=ovlsvpt3of6juetv9do09uldc&st=0btoppnq&dl=1", Dua Nyawa E12
+https://www.dropbox.com/scl/fi/cofypkpyc17le5rp8f78z/Dua-Nyawa-2026-EP12-Akhir-MalaySub.mp4?rlkey=8nuy5q2hy9bfzxe144xzgbni2&st=hcx7mfi7&dl=1
 
 
 
@@ -6379,6 +6415,21 @@ https://www.dropbox.com/scl/fi/75onjtd79nsk5nr7r8nif/The-Wolverine-2013-720p-Mal
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/jdttach018993w181sqe5/Logan.jpg?rlkey=8ni7bpi7yl57hytge7t89dv5o&st=tplj19mu&dl=1", Logan
 https://www.dropbox.com/scl/fi/5kd7g89qi598auusc2hkc/Logan-2017-720p-MalaySub.mp4?rlkey=30c4szo3ktf1c1ixqdhqouulw&st=syz2mo4z&dl=1
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/wlwewbtfwr6a47yqsu8ds/Avengers-Doomsday.jpg?rlkey=yeijm4kr3imm0soj1kotanr9x&st=1xunpel8&dl=1", Avengers: Doomsday
+https://www.dropbox.com/scl/fi/1d5wqr46qoxlz9pqh9jyo/Avengers.Doomsday.2026.1080p.MalaySub.CAM.MSM.mp4?rlkey=r4l1truz2008zrnjd1z476qn2&st=spisk40e&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/g8hlhvhcpi0nbzqxcy9zr/Ant-Man-and-the-Wasp-Quantumania.jpg?rlkey=w2fqnfqf0ibmse167qr57b0ec&st=csao1vt2&dl=1", Ant Man and the Wasp Quantumania
+https://www.dropbox.com/scl/fi/bs8z48x9w2ra1jxxqsb0d/Ant-Man.and.the.Wasp.Quantumania.2023.720p.BluRay.MalaySub.mp4?rlkey=zc2l6fjowh61530o5mao2ujhs&st=cequy8rs&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/fgblmztjfyjv4bw11h00r/The.Appakutty.jpg?rlkey=q5k62qsyobpw2rugzemkeh9s1&st=0zvwb9dl&dl=1", The Appakutty
+https://www.dropbox.com/scl/fi/jagyb8upr8dszxt9vciui/The.Appakutty.2026.720p.MalaySub.HHH.mp4?rlkey=zlzsrdbhizq3mf5yekdg11u02&st=uy695e3z&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/6081pjeff51mboxkwe90d/Korean-Kanakaraju.jpg?rlkey=cok7dfyqpatpbb7ijfgfi58xh&st=0y6a09kz&dl=1", Korean Kanakaraju
+https://www.dropbox.com/scl/fi/im4e7eszlyccqf9gexx67/Korean.Kanakaraju.2026.720p.MalaySub.WEB.MSM.mp4?rlkey=5k02x48igbd94fnnsefndj7uk&st=2vje53q5&dl=1
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo="https://www.dropbox.com/scl/fi/s66fgs9g43vmc3obt2825/Chor-Nikal-Ke-Bhaga-2.jpg?rlkey=g7rowzji0qc3d3u3i1q2wnouc&st=ay58x910&dl=1", Chor Nikal Ke Bhaga 2
+https://www.dropbox.com/scl/fi/bu5b5sav71rjgpgjd9p05/Chor.Nikal.Ke.Bhaga.2023.720p.MalaySub.WEB.MSM.mp4?rlkey=tpag43r7lkw7g4w5nnbdmvn9q&st=e6vlpzr0&dl=1
+
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
 
 
@@ -6388,3 +6439,10 @@ https://www.dropbox.com/scl/fi/5kd7g89qi598auusc2hkc/Logan-2017-720p-MalaySub.mp
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
 
 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="1. Movie on Disember" group-logo="" tvg-logo=" ", 
